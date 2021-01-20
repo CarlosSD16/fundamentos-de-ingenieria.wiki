@@ -1,0 +1,6 @@
+Modelo de Dominio o Conceptual: Puede utilizarse para capturar y expresar el entendimiento ganado en un área bajo análisis como paso previo al diseño de un sistema. El modelo de dominio es utilizado por el analista como un medio para comprender el sector de negocios al cual el sistema va a servir.
+****
+Las clases se obtienen de la base de del conocimiento de unos pocos expertos del dominio o posiblemente del conocimiento de asociado con sistemas similares al que estamos desarrollando.
+* Las clases tienen atributos, pero normalmente ninguna o muy pocas operaciones.
+* Puede hacer la traza de las clases hasta la experiencia de los expertos del dominio. No hay forma evidente de hacer la traza entre el modelo de dominio y los casos de usos del sistema a desarrollar.
+La siguiente imagen muestra las principales entidades involucradas en el sistema, cada entidad tiene sus atributos ya sea public, private o protected según la necesidad del sistema y sus métodos con sus respectivos pases de parámetros ya sea por valor o referencia.
